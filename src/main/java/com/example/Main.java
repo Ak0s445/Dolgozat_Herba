@@ -1,3 +1,6 @@
+//Készítette: Cipola Ákos
+//Osztály : II-N
+//Dátum : 2026.01.04
 package com.example;
 
 import com.example.controllers.MainController;

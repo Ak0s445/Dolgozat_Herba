@@ -1,3 +1,6 @@
+//Készítette: Cipola Ákos
+//Osztály : II-N
+//Dátum : 2026.01.04
 package com.example.models;
 
 import java.io.BufferedReader;
@@ -10,7 +13,7 @@ import com.google.gson.Gson;
 
 public class Restapi {
 
-    // 🔴 FONTOS: NEM plants, hanem herbs
+    
     private final String url = "http://localhost:8000/api/herbs";
 
     public ArrayList<Plant> getPlants() {
@@ -39,7 +42,7 @@ public class Restapi {
             in.close();
             con.disconnect();
 
-            // 🔑 JSON → Result objektum
+            
             Gson gson = new Gson();
             Result result = gson.fromJson(response.toString(), Result.class);
 
